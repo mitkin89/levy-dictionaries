@@ -6,7 +6,7 @@ Jacob Levys zwei Wörterbücher des nachbiblischen Hebräisch und Aramäisch, na
 
 | Werk | Einträge | Stichwörter | verlinkte Stellen | erklärte Abkürzungen |
 | --- | ---: | ---: | ---: | ---: |
-| *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim*, Bd. 1–4, mit den Nachträgen von H. L. Fleischer und L. Goldschmidt | 19.503 | 23.362 | 52.495 | 120.075 |
+| *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim*, Bd. 1–4, 2. Auflage, Berlin und Wien 1924, mit den Nachträgen von H. L. Fleischer und L. Goldschmidt | 19.503 | 23.362 | 52.495 | 120.075 |
 | *Chaldäisches Wörterbuch über die Targumim und einen großen Theil des rabbinischen Schriftthums*, Bd. 1–2 | 7.232 | 8.682 | 38.605 | 63.018 |
 
 Die Daten entstanden für die freie Desktop-Bibliothek [Safran](https://github.com/mitkin89/Safran). Dort sind beide Wörterbücher offline durchsuchbar, mit den zitierten Texten und mit Wortkarten zu den Targumim verknüpft.

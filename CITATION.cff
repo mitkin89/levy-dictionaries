@@ -13,6 +13,10 @@ keywords: [Levy, dictionary, Talmud, Midrash, Targum, Aramaic, Rabbinic Hebrew, 
 references:
   - type: book
     title: "Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim"
+    edition: "2nd edition, with supplements by H. L. Fleischer and L. Goldschmidt"
+    year: 1924
+    location:
+      name: "Berlin and Vienna"
     authors:
       - family-names: Levy
         given-names: Jacob

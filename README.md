@@ -6,7 +6,7 @@ Jacob Levy's two dictionaries of post-biblical Hebrew and Aramaic, transcribed f
 
 | Work | Entries | Headwords | Linked references | Explained abbreviations |
 | --- | ---: | ---: | ---: | ---: |
-| *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim*, vols. 1–4, with the supplements of H. L. Fleischer and L. Goldschmidt | 19,503 | 23,362 | 52,495 | 120,075 |
+| *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim*, vols. 1–4, 2nd edition, Berlin and Vienna 1924, with the supplements of H. L. Fleischer and L. Goldschmidt | 19,503 | 23,362 | 52,495 | 120,075 |
 | *Chaldäisches Wörterbuch über die Targumim und einen großen Theil des rabbinischen Schriftthums*, vols. 1–2 | 7,232 | 8,682 | 38,605 | 63,018 |
 
 The data were prepared for the free desktop library [Safran](https://github.com/mitkin89/Safran), where both dictionaries are searchable offline, linked to the texts they cite and to word cards for the Targumim.
