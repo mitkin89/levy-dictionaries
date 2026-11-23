@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Levy's dictionaries – digital edition: Wörterbuch über die Talmudim und Midraschim; Chaldäisches Wörterbuch über die Targumim"
+authors:
+  - family-names: Itkin
+    given-names: Igor Mendel
+version: "1.0.0"
+date-released: "2026-11-23"
+license: CC-BY-4.0
+repository-code: "https://github.com/mitkin89/levy-dictionaries"
+keywords: [Levy, dictionary, Talmud, Midrash, Targum, Aramaic, Rabbinic Hebrew, Jewish Aramaic, DSL]
+references:
+  - type: book
+    title: "Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim"
+    authors:
+      - family-names: Levy
+        given-names: Jacob
+  - type: book
+    title: "Chaldäisches Wörterbuch über die Targumim und einen großen Theil des rabbinischen Schriftthums"
+    authors:
+      - family-names: Levy
+        given-names: Jacob

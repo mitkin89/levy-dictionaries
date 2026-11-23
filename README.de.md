@@ -1,0 +1,36 @@
+# Levys Wörterbücher – digitale Ausgabe
+
+[English](README.md) · **Deutsch**
+
+Jacob Levys zwei Wörterbücher des nachbiblischen Hebräisch und Aramäisch, nach den gedruckten Bänden transkribiert, als strukturierte Daten und als fertiges DSL-Wörterbuch:
+
+| Werk | Einträge | Stichwörter | verlinkte Stellen | erklärte Abkürzungen |
+| --- | ---: | ---: | ---: | ---: |
+| *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim*, Bd. 1–4, mit den Nachträgen von H. L. Fleischer und L. Goldschmidt | 19.503 | 23.362 | 52.495 | 120.075 |
+| *Chaldäisches Wörterbuch über die Targumim und einen großen Theil des rabbinischen Schriftthums*, Bd. 1–2 | 7.232 | 8.682 | 38.605 | 63.018 |
+
+Die Daten entstanden für die freie Desktop-Bibliothek [Safran](https://github.com/mitkin89/Safran). Dort sind beide Wörterbücher offline durchsuchbar, mit den zitierten Texten und mit Wortkarten zu den Targumim verknüpft.
+
+## Inhalt
+
+| Ordner | Inhalt |
+| --- | --- |
+| `data/<werk>.json` | `{"title", "entries": [{"heads": [...], "html": "...", "text": "..."}]}` – Stichwörter (unpunktiert; jede Schreibvariante ein eigenes Stichwort), der Artikel als HTML und als reiner Text |
+| `dsl/<werk>.dsl` | dasselbe als ABBYY-Lingvo-DSL-Wörterbuch (UTF-8 mit BOM) für GoldenDict, Safran und andere Wörterbuchprogramme |
+| `abbreviations/<werk>.json` | Levys Abkürzungsverzeichnisse, Grundlage der Erklärungen im HTML |
+
+Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) beschrieben: Abkürzungen mit Auflösung (`<abbr data-t>`), Stellenangaben als Sefaria-Verweise (`<a data-sref>`), Nachträge von Fleischer und (ohne Namen) Goldschmidt am Ende des jeweiligen Eintrags.
+
+## Methode und Verlässlichkeit
+
+- Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert und zu Einträgen zusammengesetzt; Abkürzungen und Stellenangaben wurden per Skript ausgezeichnet. Nachträge, die an anderer Stelle der Bände gedruckt sind, stehen bei ihrem Eintrag.
+- Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort und möglichst der Seite im Druck.
+
+## Lizenz
+
+- Levys Wörterbücher und die Nachträge von Fleischer und Goldschmidt sind **gemeinfrei** (Levy †1878, Fleischer †1888, Goldschmidt †1950).
+- Transkription, strukturierte Daten, DSL-Dateien und Abkürzungslisten: **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)**, siehe [LICENSE.md](LICENSE.md).
+
+## Zitieren
+
+Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.

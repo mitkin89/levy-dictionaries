@@ -1,0 +1,11 @@
+{
+  "title": "Levy's dictionaries – digital edition: Wörterbuch über die Talmudim und Midraschim (vols. 1–4) and Chaldäisches Wörterbuch über die Targumim (vols. 1–2)",
+  "upload_type": "dataset",
+  "description": "Transcription of Jacob Levy's two dictionaries of post-biblical Hebrew and Aramaic: the Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim (4 vols., with the supplements of H. L. Fleischer and L. Goldschmidt; 19,503 entries) and the Chaldäisches Wörterbuch über die Targumim (2 vols.; 7,232 entries). Structured JSON with headwords, HTML and plain text, abbreviations explained, references to Bible, Mishnah, Talmud and Midrash resolved; also as DSL dictionaries. Transcribed with Claude (Anthropic, 2026) from page images in eScriptorium; a working transcription, not a critical edition. Prepared for the Safran library (https://github.com/mitkin89/Safran).",
+  "creators": [{"name": "Itkin, Igor Mendel"}],
+  "license": "cc-by-4.0",
+  "keywords": ["Levy", "dictionary", "Talmud", "Midrash", "Targum", "Aramaic", "Rabbinic Hebrew", "DSL"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/mitkin89/Safran", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

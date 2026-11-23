@@ -1,0 +1,42 @@
+# Levy's dictionaries – digital edition
+
+**English** · [Deutsch](README.de.md)
+
+Jacob Levy's two dictionaries of post-biblical Hebrew and Aramaic, transcribed from the printed volumes, as structured data and as a ready-to-use DSL dictionary:
+
+| Work | Entries | Headwords | Linked references | Explained abbreviations |
+| --- | ---: | ---: | ---: | ---: |
+| *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim*, vols. 1–4, with the supplements of H. L. Fleischer and L. Goldschmidt | 19,503 | 23,362 | 52,495 | 120,075 |
+| *Chaldäisches Wörterbuch über die Targumim und einen großen Theil des rabbinischen Schriftthums*, vols. 1–2 | 7,232 | 8,682 | 38,605 | 63,018 |
+
+The data were prepared for the free desktop library [Safran](https://github.com/mitkin89/Safran), where both dictionaries are searchable offline, linked to the texts they cite and to word cards for the Targumim.
+
+## Contents
+
+| Folder | Content |
+| --- | --- |
+| `data/<work>.json` | `{"title", "entries": [{"heads": [...], "html": "...", "text": "..."}]}` – headwords (unpointed; every spelling variant its own headword), the article as HTML, and as plain text |
+| `dsl/<work>.dsl` | the same as an ABBYY Lingvo DSL dictionary (UTF-8 with BOM) for GoldenDict, Safran and other dictionary programs |
+| `abbreviations/<work>.json` | Levy's lists of abbreviations, used for the explanations in the HTML |
+
+### HTML markup
+
+- `<div class="dl" style="margin-left:Nem">` – one paragraph of the article, indented as printed.
+- `<b>`, `<i>` – bold and italic as printed (the pointed headword is bold).
+- `<abbr class="gab" data-t="…">m.</abbr>` – an abbreviation with its expansion.
+- `<a class="dsrc" data-sref="Genesis 20:5">20, 5</a>` – a reference to the Bible, Mishnah, Talmud Bavli or Yerushalmi, Midrash, resolved to a [Sefaria](https://www.sefaria.org)-style reference (book chapter:verse, tractate folio).
+- Supplements (*Nachträge*) by Fleischer, and the unsigned ones by Goldschmidt, stand at the end of the entry they belong to.
+
+## Method and reliability
+
+- The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium and assembled into entries; abbreviations and references were marked by script. Supplements printed elsewhere in the volumes were moved to their entries.
+- This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. Please report errors as an issue, with headword and, if possible, the page of the print.
+
+## License
+
+- Levy's dictionaries, Fleischer's and Goldschmidt's supplements are in the **public domain** (Levy †1878, Fleischer †1888, Goldschmidt †1950).
+- The transcription, the structured data, the DSL files and the abbreviation lists: **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. See [LICENSE.md](LICENSE.md).
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.
