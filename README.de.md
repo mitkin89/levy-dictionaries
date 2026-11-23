@@ -2,6 +2,8 @@
 
 [English](README.md) · **Deutsch**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465108.svg)](https://doi.org/10.5281/zenodo.24465108)
+
 Jacob Levys zwei Wörterbücher des nachbiblischen Hebräisch und Aramäisch, nach den gedruckten Bänden transkribiert, als strukturierte Daten und als fertiges DSL-Wörterbuch:
 
 | Werk | Einträge | Stichwörter | verlinkte Stellen | erklärte Abkürzungen |
@@ -34,3 +36,5 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 ## Zitieren
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
+
+> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.0.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108

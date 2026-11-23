@@ -2,6 +2,8 @@
 
 **English** · [Deutsch](README.de.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465108.svg)](https://doi.org/10.5281/zenodo.24465108)
+
 Jacob Levy's two dictionaries of post-biblical Hebrew and Aramaic, transcribed from the printed volumes, as structured data and as a ready-to-use DSL dictionary:
 
 | Work | Entries | Headwords | Linked references | Explained abbreviations |
@@ -40,3 +42,5 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 ## Citation
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.
+
+> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.0.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108

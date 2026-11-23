@@ -8,6 +8,11 @@ authors:
 version: "1.0.0"
 date-released: "2026-11-23"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24465108
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24465108
+    description: "Zenodo archive of version 1.0.0"
 repository-code: "https://github.com/mitkin89/levy-dictionaries"
 keywords: [Levy, dictionary, Talmud, Midrash, Targum, Aramaic, Rabbinic Hebrew, Jewish Aramaic, DSL]
 references:
