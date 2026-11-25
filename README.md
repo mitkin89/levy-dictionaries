@@ -1,5 +1,11 @@
 # Levy's dictionaries – digital edition
 
+<p align="center">
+  <img src="portraits/levy.jpg" alt="Jacob Levy" title="Jacob Levy" height="180">
+  <br>
+  <sub>Jacob Levy</sub>
+</p>
+
 **English** · [Deutsch](README.de.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465108.svg)](https://doi.org/10.5281/zenodo.24465108)
