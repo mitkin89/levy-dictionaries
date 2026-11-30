@@ -32,13 +32,18 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 - `<div class="dl" style="margin-left:Nem">` – one paragraph of the article, indented as printed.
 - `<b>`, `<i>` – bold and italic as printed (the pointed headword is bold).
 - `<abbr class="gab" data-t="…">m.</abbr>` – an abbreviation with its expansion.
-- `<a class="dsrc" data-sref="Genesis 20:5">20, 5</a>` – a reference to the Bible, Mishnah, Talmud Bavli or Yerushalmi, Midrash, resolved to a [Sefaria](https://www.sefaria.org)-style reference (book chapter:verse, tractate folio).
+- `<a class="dsrc" data-sref="Genesis 20:5">20, 5</a>` – a reference to the Bible, Mishnah, Talmud Bavli or Yerushalmi, Midrash, resolved to a [Sefaria](https://www.sefaria.org)-style reference (book chapter:verse, tractate folio; Yerushalmi as chapter:halakhah:segment in Guggenheimer's numbering).
 - Supplements (*Nachträge*) by Fleischer, and the unsigned ones by Goldschmidt, stand at the end of the entry they belong to.
 
 ## Method and reliability
 
 - The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium and assembled into entries; abbreviations and references were marked by script. Supplements printed elsewhere in the volumes were moved to their entries.
 - This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. Please report errors as an issue, with headword and, if possible, the page of the print.
+
+## Changes in 1.1.0 (2026-11-30)
+
+- Yerushalmi references with folio and column of the Krotoschin edition („j. Ber. II, 4ᵈ“) now point to the exact passage in Guggenheimer's numbering (chapter:halakhah:segment, the start of the column), using the Venice/Krotoschin concordance from Sefaria; 9,764 references in the Talmud/Midrash dictionary, before only to the chapter.
+- New links: Sifre by piska (194, e.g. „Sifre Haasinu § 308“ → Sifrei Devarim 308) and Midrash Tehillim by psalm (193).
 
 ## License
 
@@ -49,4 +54,4 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.
 
-> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.0.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
+> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108

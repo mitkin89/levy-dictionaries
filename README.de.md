@@ -34,6 +34,11 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert und zu Einträgen zusammengesetzt; Abkürzungen und Stellenangaben wurden per Skript ausgezeichnet. Nachträge, die an anderer Stelle der Bände gedruckt sind, stehen bei ihrem Eintrag.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort und möglichst der Seite im Druck.
 
+## Änderungen in 1.1.0 (30. 11. 2026)
+
+- Jeruschalmi-Stellen mit Blatt und Spalte der Krotoschiner Ausgabe („j. Ber. II, 4ᵈ“) verweisen jetzt auf die genaue Stelle in Guggenheimers Zählung (Kapitel:Halacha:Segment, Anfang der Spalte), über die Konkordanz Venedig/Krotoschin von Sefaria; 9764 Stellen im Talmud-/Midrasch-Wörterbuch, bisher nur auf das Kapitel.
+- Neu verlinkt: Sifre nach Piska (194, z. B. „Sifre Haasinu § 308“ → Sifrei Devarim 308) und Midrasch Tehillim nach Psalm (193).
+
 ## Lizenz
 
 - Levys Wörterbücher und die Nachträge von Fleischer und Goldschmidt sind **gemeinfrei** (Levy †1878, Fleischer †1888, Goldschmidt †1950).
@@ -43,4 +48,4 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
 
-> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.0.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
+> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
