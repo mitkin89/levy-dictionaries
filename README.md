@@ -40,6 +40,11 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 - The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium and assembled into entries; abbreviations and references were marked by script. Supplements printed elsewhere in the volumes were moved to their entries.
 - This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. Please report errors as an issue, with headword and, if possible, the page of the print.
 
+## Changes in 1.3.0 (2026-12-01)
+
+- *Chaldäisches Wörterbuch*: references now point to the Targum quoted instead of the Hebrew Bible text (30,594 references). Pentateuch: Onkelos (7,347), for Levy's „J.“ and „J. I“ Pseudo-Jonathan (3,602), for „J. II“ the Fragment Targum (Targum Jerusalem, 772); Prophets: Targum Jonathan (9,052); Writings: the Targum of the book (8,139), for „Esth. II“ Targum Sheni (523); Chronicles: the Targum of Chronicles (1,159). Daniel, Ezra and Nehemiah, and references after „hbr.“ or „zu …“, still point to the Bible.
+- *Wörterbuch über die Talmudim und Midraschim*: Yalkut references by folio and column („Jalk. zu Ps. 105, 123ᵇ“) were linked as a verse; now only the chapter is linked (4 references).
+
 ## Changes in 1.2.0 (2026-12-01)
 
 - Mishnah references without a preceding “M” („Aboth 1, 13“, „Ohol. III, 5“) are now linked: 440 in the *Wörterbuch über die Talmudim und Midraschim*, 55 in the *Chaldäisches Wörterbuch*. Only passages that exist in the Mishnah; after „j.“, „Tos.“, „b.“ or a midrash title nothing is linked as Mishnah.
@@ -59,4 +64,4 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.
 
-> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.2.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
+> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.3.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108

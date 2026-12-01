@@ -34,6 +34,11 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert und zu Einträgen zusammengesetzt; Abkürzungen und Stellenangaben wurden per Skript ausgezeichnet. Nachträge, die an anderer Stelle der Bände gedruckt sind, stehen bei ihrem Eintrag.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort und möglichst der Seite im Druck.
 
+## Änderungen in 1.3.0 (1. 12. 2026)
+
+- *Chaldäisches Wörterbuch*: Die Stellenangaben führen jetzt auf den zitierten Targum statt auf den hebräischen Bibeltext (30 594 Stellen). Pentateuch: Onkelos (7 347), bei Levys „J.“ und „J. I“ Pseudo-Jonathan (3 602), bei „J. II“ das Fragmententargum (Targum Jerusalem, 772); Propheten: Targum Jonathan (9 052); Schriften: der Targum des jeweiligen Buches (8 139), bei „Esth. II“ Targum Scheni (523); Chronik: Targum der Chronik (1 159). Daniel, Esra und Nehemia sowie Stellen nach „hbr.“ oder „zu …“ verweisen weiter auf die Bibel.
+- *Wörterbuch über die Talmudim und Midraschim*: Jalkut-Angaben nach Blatt und Spalte („Jalk. zu Ps. 105, 123ᵇ“) waren als Vers verlinkt; jetzt ist nur das Kapitel verlinkt (4 Stellen).
+
 ## Änderungen in 1.2.0 (1. 12. 2026)
 
 - Mischna-Stellen ohne vorangestelltes „M“ („Aboth 1, 13“, „Ohol. III, 5“) sind jetzt verlinkt: 440 im *Wörterbuch über die Talmudim und Midraschim*, 55 im *Chaldäischen Wörterbuch*. Nur Stellen, die es in der Mischna gibt; nach „j.“, „Tos.“, „b.“ oder einem Midrasch-Titel wird nicht als Mischna verlinkt.
@@ -53,4 +58,4 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
 
-> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.2.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
+> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.3.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
