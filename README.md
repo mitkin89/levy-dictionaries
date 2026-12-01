@@ -44,6 +44,7 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 - *Chaldäisches Wörterbuch*: references now point to the Targum quoted instead of the Hebrew Bible text (30,594 references). Pentateuch: Onkelos (7,347), for Levy's „J.“ and „J. I“ Pseudo-Jonathan (3,602), for „J. II“ the Fragment Targum (Targum Jerusalem, 772); Prophets: Targum Jonathan (9,052); Writings: the Targum of the book (8,139), for „Esth. II“ Targum Sheni (523); Chronicles: the Targum of Chronicles (1,159). Daniel, Ezra and Nehemiah, and references after „hbr.“ or „zu …“, still point to the Bible.
 - *Wörterbuch über die Talmudim und Midraschim*: Yalkut references by folio and column („Jalk. zu Ps. 105, 123ᵇ“) were linked as a verse; now only the chapter is linked (4 references).
+- *Chaldäisches Wörterbuch*: 10 more Yalkut references by remez linked.
 
 ## Changes in 1.2.0 (2026-12-01)
 

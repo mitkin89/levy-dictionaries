@@ -38,6 +38,7 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 
 - *Chaldäisches Wörterbuch*: Die Stellenangaben führen jetzt auf den zitierten Targum statt auf den hebräischen Bibeltext (30 594 Stellen). Pentateuch: Onkelos (7 347), bei Levys „J.“ und „J. I“ Pseudo-Jonathan (3 602), bei „J. II“ das Fragmententargum (Targum Jerusalem, 772); Propheten: Targum Jonathan (9 052); Schriften: der Targum des jeweiligen Buches (8 139), bei „Esth. II“ Targum Scheni (523); Chronik: Targum der Chronik (1 159). Daniel, Esra und Nehemia sowie Stellen nach „hbr.“ oder „zu …“ verweisen weiter auf die Bibel.
 - *Wörterbuch über die Talmudim und Midraschim*: Jalkut-Angaben nach Blatt und Spalte („Jalk. zu Ps. 105, 123ᵇ“) waren als Vers verlinkt; jetzt ist nur das Kapitel verlinkt (4 Stellen).
+- *Chaldäisches Wörterbuch*: 10 weitere Jalkut-Stellen nach Remes verlinkt.
 
 ## Änderungen in 1.2.0 (1. 12. 2026)
 
