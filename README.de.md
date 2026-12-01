@@ -34,6 +34,11 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert und zu Einträgen zusammengesetzt; Abkürzungen und Stellenangaben wurden per Skript ausgezeichnet. Nachträge, die an anderer Stelle der Bände gedruckt sind, stehen bei ihrem Eintrag.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort und möglichst der Seite im Druck.
 
+## Änderungen in 1.2.0 (1. 12. 2026)
+
+- Mischna-Stellen ohne vorangestelltes „M“ („Aboth 1, 13“, „Ohol. III, 5“) sind jetzt verlinkt: 440 im *Wörterbuch über die Talmudim und Midraschim*, 55 im *Chaldäischen Wörterbuch*. Nur Stellen, die es in der Mischna gibt; nach „j.“, „Tos.“, „b.“ oder einem Midrasch-Titel wird nicht als Mischna verlinkt.
+- Jalkut Schimoni nach Remes („Jalk. II § 302“) ist verlinkt (23); Levys Angaben nach Blatt und Spalte („Jalk. I, 195ᵃ“) bleiben unverlinkt.
+
 ## Änderungen in 1.1.0 (30. 11. 2026)
 
 - Jeruschalmi-Stellen mit Blatt und Spalte der Krotoschiner Ausgabe („j. Ber. II, 4ᵈ“) verweisen jetzt auf die genaue Stelle in Guggenheimers Zählung (Kapitel:Halacha:Segment, Anfang der Spalte), über die Konkordanz Venedig/Krotoschin von Sefaria; 9764 Stellen im Talmud-/Midrasch-Wörterbuch, bisher nur auf das Kapitel.
@@ -48,4 +53,4 @@ Die Auszeichnung im HTML ist in der [englischen Fassung](README.md#html-markup) 
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
 
-> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
+> Itkin, Igor Mendel (Hg.). *Levy's dictionaries – digital edition*. Version 1.2.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108

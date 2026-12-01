@@ -40,6 +40,11 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 - The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium and assembled into entries; abbreviations and references were marked by script. Supplements printed elsewhere in the volumes were moved to their entries.
 - This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. Please report errors as an issue, with headword and, if possible, the page of the print.
 
+## Changes in 1.2.0 (2026-12-01)
+
+- Mishnah references without a preceding “M” („Aboth 1, 13“, „Ohol. III, 5“) are now linked: 440 in the *Wörterbuch über die Talmudim und Midraschim*, 55 in the *Chaldäisches Wörterbuch*. Only passages that exist in the Mishnah; after „j.“, „Tos.“, „b.“ or a midrash title nothing is linked as Mishnah.
+- Yalkut Shimoni by remez („Jalk. II § 302“) is linked (23); Levy's references by folio and column („Jalk. I, 195ᵃ“) remain unlinked.
+
 ## Changes in 1.1.0 (2026-11-30)
 
 - Yerushalmi references with folio and column of the Krotoschin edition („j. Ber. II, 4ᵈ“) now point to the exact passage in Guggenheimer's numbering (chapter:halakhah:segment, the start of the column), using the Venice/Krotoschin concordance from Sefaria; 9,764 references in the Talmud/Midrash dictionary, before only to the chapter.
@@ -54,4 +59,4 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.
 
-> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
+> Itkin, Igor Mendel (ed.). *Levy's dictionaries – digital edition*. Version 1.2.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24465108
